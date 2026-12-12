@@ -908,3 +908,7 @@ html[lang="kn"] .envelope-tap-label,
 html[lang="kn"] .guestbook-submit-btn {
   font-family: "Noto Serif Kannada", "Plus Jakarta Sans", serif;
 }
+html[lang="kn"] [data-i18n="heroQuote"] {
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
